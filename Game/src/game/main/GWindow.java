@@ -9,7 +9,6 @@ import java.awt.event.*;
 import javax.swing.*;
 
 import engine.assets.Frame;
-import engine.assets.entity.Hitbox;
 import engine.tools.Limits;
 
 public class GWindow extends JFrame {
