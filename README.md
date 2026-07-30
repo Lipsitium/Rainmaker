@@ -5,6 +5,6 @@ The current version as of 30th of July 2026 is very primitive, it has memory lea
 ### Planned
 This is my only project (that I'm working on) as of 30th of July 2026, the following is what is planned to be added/fixed:
 * Fix the memory leak
-* Add a global timer instead of using "Thread.sleep()", for simplicity, also allows for greater control over time.
-* Player character for interacting
+* Find a good method for Thread manipulation or a better system 
+* Player character for interaction
 * Better rain
